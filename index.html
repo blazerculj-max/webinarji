@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prijava na webinar</title>
+  <meta name="description" content="Prijavite se na webinar in prejmite povezavo ter vnos za koledar.">
+  <meta property="og:title" content="Prijava na webinar">
+  <meta property="og:description" content="Prijavite se in prejmite povezavo za Google Meet ter vnos za koledar.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="assets/ikona.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/slog.css">
+  <script type="module" src="assets/prijava.js"></script>
+</head>
+<body>
+  <div id="demo-pas" class="demo-pas" hidden></div>
+  <header class="glava">
+    <div class="okvir glava__notranja">
+      <span class="znamka" id="znamka" hidden><span class="znamka__pika"></span><span id="znamka-ime"></span></span>
+    </div>
+  </header>
+  <main class="okvir" id="vsebina" aria-live="polite">
+    <div class="okostje" aria-label="Nalagam">
+      <div class="o-kratko"></div><div class="o-naslov"></div><div></div><div class="o-kratko"></div>
+    </div>
+  </main>
+  <footer class="noga okvir" id="noga"></footer>
+</body>
+</html>
